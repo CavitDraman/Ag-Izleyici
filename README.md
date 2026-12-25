@@ -67,6 +67,12 @@ Android SDK'daki araçla denetlemek için: `apksigner verify --print-certs agizl
 
 Bu depoda yalnızca uygulamanın kurulum dosyası yayımlanır; kaynak kod paylaşılmaz.
 
+## Kullanım koşulları
+
+© 2026 Cavit Dıraman. Tüm hakları saklıdır. Uygulamayı ücretsiz indirip kullanabilirsin. İzinsiz değiştirilemez, satılamaz veya başka yerde yayımlanamaz. Uygulama olduğu gibi sunulur, garanti verilmez.
+
+Uygulamadaki açık kaynak bileşenler kendi lisanslarına tabidir: [Üçüncü taraf lisansları](UCUNCU-TARAF-LISANSLARI.md)
+
 ## Geliştirici
 
 Cavit Dıraman. Hata ve önerilerini [Issues](../../issues) bölümüne yazabilirsin.
